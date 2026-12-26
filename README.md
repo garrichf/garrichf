@@ -6,4 +6,4 @@ I build apps in Melbourne. By day I'm an AI engineer.
 
 **Earlier: [Fall detection](https://github.com/garrichf/i42---Fall-Detection-System-utilizing-Computer-Vision-and-LSTM)**, a university group project that spots falls from an ordinary camera.
 
-More at [garrich.dev](https://garrich.dev). Say hi on [LinkedIn](https://www.linkedin.com/in/garrichfh/) or [X](https://x.com/garrichfh).
+More at [garrich.dev](https://garrich.dev). Say hi on [X](https://x.com/garrichfh) or [LinkedIn](https://www.linkedin.com/in/garrichfh/).
